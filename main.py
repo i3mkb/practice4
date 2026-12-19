@@ -1,6 +1,7 @@
 '''Практическая работа 4 работа с матрицами'''
 import random
 
+
 def read_integer(message):
     """Считывает целое число."""
     while True:
@@ -119,7 +120,6 @@ def replace_below_first_row_sum(matrix):
             if val < first_row_sum:
                 row[j] = first_row_sum
 
-
     print("Массив после замены:")
     show_array(matrix)
 
@@ -200,4 +200,3 @@ main()
 
 print("Изменение в ветке A")
 print("Изменение в ветке B")
-
